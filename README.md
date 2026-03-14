@@ -9,7 +9,7 @@ The `hubx-docs` repository contains the official documentation for the FastFitHu
 ## Repository Structure
 
 - **`protocol/`**: Contains documentation about the Proof-of-Workout (PoWk) protocol, the reward engine, and the verification model.
-- **`architecture/`**: Contains documentation about the system architecture and the multi-asset reward system.
+- **`architecture/`**: Contains documentation about the system architecture, including a system overview and the multi-asset reward system.
 - **`diagrams/`**: Contains architecture and flow diagrams for the FastFitHub ecosystem.
 
 ## Documentation Topics
